@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fleet - LogisticsTech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">LogisticsTech</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="fleet.html" class="active">Fleet</a>
+                <a href="book.html">Booking</a>
+                <a href="track.html">Tracking</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-container container">
+        <div class="page-header">
+            <h1>Vehicle Fleet Management</h1>
+            <p>View the real-time availability and capacity of our transport vehicles.</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto;">
+            <div class="glass-card">
+                <h3>Current Vehicles</h3>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Vehicle Name</th>
+                                <th>Capacity</th>
+                                <th>Type</th>
+                                <th>Availability Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="fleetTbody">
+                            <!-- Populated by JS -->
+                            <tr>
+                                <td colspan="4" class="text-center">Loading fleet data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 LogisticsTech. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

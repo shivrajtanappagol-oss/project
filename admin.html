@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - LogisticsTech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">LogisticsTech Admin</a>
+            <nav class="nav-links">
+                <a href="admin.html" class="active">Dashboard (Shipments)</a>
+                <a href="#" onclick="logoutAdmin()">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-container container" id="adminDashboard">
+        <div class="page-header" style="text-align: left;">
+            <h1>Management Dashboard</h1>
+            <p>Control center for all logistics operations.</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Recent Shipments</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tracking ID</th>
+                            <th>Customer</th>
+                            <th>Route</th>
+                            <th>Status Update</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminShipmentsTbody">
+                        <!-- Data loaded via JS -->
+                        <tr>
+                            <td colspan="5" class="text-center">Loading Data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 LogisticsTech. Admin Portal.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Check admin logic
+        if (!localStorage.getItem('admin_token')) {
+            window.location.href = 'admin_login.html';
+        }
+
+        function logoutAdmin() {
+            localStorage.removeItem('admin_token');
+            window.location.href = 'admin_login.html';
+        }
+    </script>
+</body>
+
+</html>
